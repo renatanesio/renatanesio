@@ -2,7 +2,7 @@
 
 ## 👩🏻‍💻 About Me
 
-- 💻 Software Engineer at [Levty](https://levty.com/br)
+- 💻 Team Tech Lead at [Levty](https://levty.com/br)
 - 👩🏻‍🎓 Systems Engineer by [UFMG](https://ufmg.br)
 
 
