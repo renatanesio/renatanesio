@@ -1,39 +1,30 @@
-# Renata Nésio
+# Oi, eu sou a Renata 👋
 
-## 👩🏻‍💻 About Me
+Engenheira de sistemas pela UFMG e Tech Lead na Levty.
+Gosto de transformar problemas confusos em sistemas simples —
+de preferência com bons dados e código limpo.
 
-- 💻 Team Tech Lead at [Levty](https://levty.com/br)
-- 👩🏻‍🎓 Systems Engineer by [UFMG](https://ufmg.br)
+## 🌱 No momento
 
+- 🔭 Construindo a [Receitoteca](https://github.com/renatanesio/receitoteca),
+  minha biblioteca de receitas em JavaScript puro
+- 👶 Vivendo a maternidade de primeira viagem — meu filho
+  consome boa parte do meu tempo (e do meu coração)
 
+## 💬 Pode me chamar para falar de
 
-![renatanesio's GitHub stats](https://github-readme-stats.vercel.app/api?username=renatanesio&show_icons=true&theme=transparent)
+- Liderança técnica, BPM e JavaScript
+- Maternidade de primeira viagem — trocas, descobertas
+  e sobrevivência com carinho
+- Crochê e jogos cozy: Minecraft, My Time at Sandrock,
+  Medieval Dynasty e Cities: Skylines
+- Livros — mesmo com pouco tempo para ler ultimamente
+- Filmes de terror e vídeos de jogos de terror
+  (jogar, eu sou medrosa demais 😅)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=renatanesio&layout=compact&theme=transparent)
+## ⚡ Fun fact
 
-[![renatanesio's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=renatanesio&layout=compact&theme=tokyonight)](https://wakatime.com/@renatanesio)
+Entre um commit e outro, eu faço crochê, assisto a filme
+de terror e cuido do meu bebê.
 
-
-[![renatanesio's Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renatanesio/)
-[![renatanesio's Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/renatanesio)
-
-
-
-
-	
-
-
-<!--
-**renatanesio/renatanesio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renatanesio/)
